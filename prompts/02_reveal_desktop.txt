@@ -1,0 +1,26 @@
+Use case: identity-preserve
+Asset type: aligned 16:9 cursor-reveal layer for a portfolio hero
+
+Input image: the approved clean portrait is the exact edit target. Preserve its geometry so it overlays the original with no jump.
+
+Primary request: transform the front of the subject's face, jaw, ear, and neck into an elegant luxury liquid-glass anatomical visualisation. Change material and internal anatomy only.
+
+Absolute alignment lock: preserve the exact canvas, subject position, head size, hair silhouette, hairline, forehead contour, closed eyelids, eyebrow position, nose bridge, nose tip, nostrils, cheek volume, lips, chin, outer jawline, jaw angle, ear position, neck silhouette, shoulder placement, pose, camera angle, background, lighting direction, and crop. Do not move, resize, rotate, recrop, lengthen, or reshape any feature. The reveal must align with the base at 50% opacity.
+
+Glass boundary: apply bright translucent liquid-crystal anatomy only across the visible forehead below the hairline, the brow, nose, cheek, lips, jaw, chin, and ear. The shell follows the exact existing skin contours and looks fused to the face, not worn like a helmet or mask. It ends precisely at the natural hairline and just behind the ear. Natural hair stays completely opaque and unchanged. Nothing extends above the hairline, through the hair, around the back of the head, or beyond the existing silhouette.
+
+Facial glass: premium clear crystal with subtle white-blue reflections, soft cyan highlights, realistic optical refraction, smooth organic contours, and fine anatomical layering. Keep a faint readable impression of the exact closed eyelid, nose, and lips through the material.
+
+Jaw and teeth accuracy: place anatomically plausible upper teeth inside the maxilla and lower teeth inside the mandible. The teeth begin just behind the closed lips and follow the natural forward dental arch. The incisors sit directly behind the lips; premolars and molars curve back toward a jaw hinge just in front of the ear. Keep all teeth entirely inside the existing cheek and jaw volume. They must not float behind the jaw, drift into the neck, sit outside the face, form a flat sideways row, or disconnect from the jaw. Keep the teeth elegant, proportional, and subtly visible through glass, scientific visualisation, not horror.
+
+Jaw structure: show a refined translucent maxilla and mandible following the exact outer jaw and chin. The jaw's rear branch rises naturally toward the joint in front of the ear. Keep the chin shape unchanged. Add restrained emerald-green and cyan bioluminescent light inside the cheek and jaw cavity, softly diffused through the crystal.
+
+Ear: keep its exact size and location. Blend its contours into the clear shell without replacing it with a mechanical part.
+
+Neck: below the jaw, transition into deep smoked obsidian-black translucent glass while keeping the exact neck outline. Place the cervical vertebrae centrally inside the neck, starting just under the base of the skull and descending in a gentle column toward the torso. The vertebrae must not enter the jaw or sit behind the facial teeth. Light them subtly with cyan-green internal light.
+
+Lighting and style: keep the approved high-key white and pale icy-blue background and cyan rim light unchanged. Luxury future-technology campaign, premium scientific visualisation, realistic glass refraction, cinematic volumetric light, sophisticated and photorealistic.
+
+Preserve the subject's identity and readable facial proportions throughout.
+
+Avoid: changed face or pose, shifted nose, altered lips, opened eyes, moved ear, enlarged jaw, misaligned or floating teeth, teeth behind the neck, duplicate jaws, gore, blood, muscle, horror, full skull enclosure, rear cranium, glass dome, skull cap, glass over the hair, bald areas, helmet, visor, mechanical cyborg parts, neon background, text, logo, watermark.

@@ -1,0 +1,20 @@
+Use case: identity-preserve
+Asset type: aligned 9:16 mobile cursor-reveal layer
+
+Input images: Image 1 is the exact vertical edit target and locked composition. Image 2 is the approved desktop glass reveal, used as the reference for the material, jaw, teeth, glass, colour, and spine.
+
+Primary request: apply the same luxury liquid-glass anatomical transformation from Image 2 to Image 1 while preserving Image 1's exact vertical geometry. Change only the face and neck material and internal anatomy.
+
+Absolute alignment lock from Image 1: preserve the exact 9:16 canvas, subject position, head size, hair silhouette, hairline, forehead, closed eyelids, eyebrows, nose, nostrils, cheek, lips, chin, outer jawline, ear, neck, shoulders, the same simple top, pose, camera angle, background, lighting, and crop. Do not move, resize, rotate, recrop, or reshape anything.
+
+Glass anatomy: match Image 2's clear white-blue liquid-crystal shell across the visible forehead below the hairline, brow, nose, cheek, lips, jaw, chin, and ear. Keep natural hair fully opaque. Nothing extends above the hairline, behind the ear, into the hair, or around the rear of the head.
+
+Dental accuracy: seat upper teeth inside the maxilla and lower teeth inside the mandible. Incisors sit just behind the closed lips; the dental arches curve back inside the existing cheek toward the jaw joint in front of the ear. Keep every tooth inside the face and jaw. No floating row, no teeth behind the jaw or in the neck, no duplicate jaw.
+
+Jaw: preserve the exact outer jaw and chin. Show a refined translucent upper and lower jaw connected naturally to the joint in front of the ear. Use restrained emerald-cyan internal light matching Image 2.
+
+Neck: transition into smoked obsidian translucent glass while keeping the exact neck silhouette and the same top. Place the cervical vertebrae centrally inside the neck, starting under the skull base and descending naturally toward the torso, clearly separate from the jaw and teeth.
+
+Style and lighting: match Image 2's premium scientific visualisation, realistic crystal refraction, cool white-blue highlights, cyan-green inner glow, photorealistic luxury technology campaign. Keep Image 1's pale background and rim lighting.
+
+Avoid: identity drift, geometric drift, floating or backward teeth, jaw distortion, glass over the hair, rear skull shell, helmet, gore, blood, exposed muscle, mechanical cyborg parts, changed background, text, logo, watermark.

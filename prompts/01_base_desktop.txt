@@ -1,0 +1,26 @@
+Use case: identity-preserve
+Asset type: desktop 16:9 full-screen hero base portrait
+
+Reference image: the single uploaded photo shows me, the real person, front-facing; it is the ONLY identity source. Preserve my exact recognisable face from it.
+
+Primary request: create a premium editorial portrait of the exact same person as the input photo, in a new pose and with a new luxury future-technology campaign treatment.
+
+Pose geometry: a close three-quarter-left profile from a slightly low camera. The head tilts back and slightly up, eyes gently closed, lips resting naturally, with the underside of the nose, the chin, the jaw, and a long neck all visible. Keep real facial depth so the cheek and far side stay dimensional. The face points left. Do not create a flat side silhouette and do not rotate toward the camera.
+
+Identity lock: the subject must unmistakably remain the same person as the input photo. Preserve my exact face shape, warm medium-brown South Asian skin tone, hairline and thick voluminous black wavy hairstyle swept up, thick dark eyebrows, dark brown eyes, nose bridge and tip, nostrils, lips, cheek volume, jaw and chin shape, and my full trimmed black beard and moustache exactly. Do not slim, lengthen, lighten, darken, age, beautify, or turn the subject into a generic fashion model, and do not invent a different profile. Do not add or remove glasses. Keep natural skin texture, realistic pores, and realistic facial hair.
+
+Composition: dramatic editorial scale matching a premium technology campaign. The head and neck dominate the canvas. Hair approaches the top edge without being cut off. The neck extends into the bottom edge. Place the portrait centre-right and keep roughly the left 30% as clean, bright negative space for a headline and copy. Output only the photograph, no interface, grid, labels, buttons, or text.
+
+Background: high-key seamless white with the faintest icy-blue atmospheric gradient and a soft luminous bloom. No horizon, no objects, no studio backdrop seam.
+
+Lighting and grade: cool, premium technology-campaign lighting, soft frontal white light, a pale blue overall grade, a subtle cyan edge light around the back of the hair, gentle volumetric softness, and realistic highlights and shadows that keep the subject's real facial structure.
+
+Wardrobe: replace the dark navy suit and grey shirt from the input photo with only a minimal, quiet, unbranded pale grey or white shoulder garment at the very bottom edge.
+
+Style: ultra-realistic premium editorial photography, real skin texture and fine facial hair, a calm and ethereal future-tech campaign look, photographic rather than CGI.
+
+Future edit requirement: this exact frame will be edited into a glass-anatomical reveal, so keep clear, plausible placement of the lips, the teeth-bearing upper jaw, the lower jaw, the jaw hinge near the ear, the chin, and the neck. The clean outer silhouette must stay stable and usable as a locked edit target.
+
+Hard constraints: preserve the subject's identity from the input photo; natural opaque skin; eyes closed; no glass; no crystal; no anatomy; no bones; no visible teeth; no skull; no eyewear; no text; no UI; no logo; no watermark.
+
+Avoid: generic fashion model, over-slimmed or lengthened face, plastic skin, age change, changed hairline or hairstyle, flat lateral silhouette, front-facing portrait, too much empty background, cropped hair, cropped chin, dark backdrop, dark suit, cyberpunk, helmet, visible anatomy.

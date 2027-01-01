@@ -1,0 +1,16 @@
+Use case: identity-preserve
+Asset type: 9:16 mobile full-screen portfolio hero base portrait
+
+Input image: the approved desktop base portrait is the exact identity, face, pose, hair, expression, lighting, styling, and colour reference.
+
+Primary request: create a dedicated vertical 9:16 composition from this exact approved portrait. Preserve the same person, same recognisable face, closed eyelids, nose, lips, jaw, any facial hair, hair, upward head tilt, calm expression, the same simple quiet top, high-key pale icy-blue background, and cool cyan rim lighting. It must look like another crop from the exact same photo session, not a new person or a fresh interpretation.
+
+Composition: vertical 9:16. Keep the same three-quarter-left upward profile. Show the full hair, face, neck, and upper shoulders. Position the head in the upper-right / centre-right. Leave clean pale space in the upper-left and left-middle for mobile navigation and a headline. Keep the nose, chin, ear, and neck safely inside the canvas. The subject should be large and dramatic but not an extreme close-up when used as a full-screen phone background.
+
+Alignment requirement: establish a locked mobile frame for a second anatomical edit. Keep clear placement of the lips, upper jaw, lower jaw, jaw hinge, ear, and neck. Do not distort the approved identity.
+
+Style: ultra-realistic premium future-technology editorial photography, natural opaque skin, the same pale-blue grade, the same soft white studio light, the same subtle cyan edge light, realistic skin and facial hair.
+
+Constraints: preserve the approved face and styling; no glasses; no glass; no anatomy; no skull; no visible teeth; no text; no UI; no logos; no watermark.
+
+Avoid: changing identity, changing nose or eyelids, longer face, different facial hair, different hair, a flat side profile, too much empty space, cropped hair, cropped chin, dark background, visible anatomy, futuristic helmet.
