@@ -29,13 +29,29 @@ npm run dev
 On Windows PowerShell, if `npm` is blocked by the execution policy, use
 `npm.cmd run dev` instead.
 
-Production checks:
+The site is a static export (`output: "export"`), so builds land in `out/`.
+
+Local checks and preview:
 
 ```bash
 npm run typecheck
 npm run build
-npm run start
+npm run preview      # serves out/ at http://localhost:3000
 ```
+
+## Deploy to GitHub Pages (`brajshivvedi.github.io`)
+
+1. Create a public GitHub repo named exactly **`brajshivvedi.github.io`** (no README/gitignore).
+2. Push this folder's `main` branch to it:
+
+   ```bash
+   git remote add origin https://github.com/brajshivvedi/brajshivvedi.github.io.git
+   git push -u origin main
+   ```
+
+3. In the repo: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+   The workflow in `.github/workflows/deploy.yml` builds `out/` and deploys it on every
+   push to `main`. The site goes live at `https://brajshivvedi.github.io`.
 
 ## Images
 
